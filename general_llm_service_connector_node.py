@@ -6,6 +6,7 @@ from .llm_connectors import GeneralLLMServiceConnector
 
 
 class GeneralLLMServiceConnectorNode:
+    NODE_NAME = "General LLM Service Connector 🦉| OwlV"
     @classmethod
     def INPUT_TYPES(cls):
         return {

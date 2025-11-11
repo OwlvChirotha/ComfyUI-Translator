@@ -5,6 +5,7 @@ from .llm_client import LLMClient
 
 
 class OllamaLLMConnectorNode:
+    NODE_NAME = "Ollama LLM Connector 🦉| OwlV"
     @classmethod
     def INPUT_TYPES(cls):
         return {

@@ -6,6 +6,7 @@ from .llm_connectors import ZhiPuConnector
 
 
 class ZhiPuServiceConnectorNode:
+    NODE_NAME = "ZhiPu Service Connector 🦉| OwlV"
     @classmethod
     def INPUT_TYPES(cls):
         return {

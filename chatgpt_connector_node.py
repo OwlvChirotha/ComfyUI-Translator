@@ -6,6 +6,7 @@ from .llm_connectors import OpenAIConnector
 
 
 class ChatGPTServiceConnectorNode:
+    NODE_NAME = "ChatGPT Service Connector 🦉| OwlV"
     @classmethod
     def INPUT_TYPES(cls):
         return {

@@ -58,6 +58,7 @@ class GeminiConnector(GeneralLLMServiceConnector):
 
 
 class GeminiServiceConnectorNode:
+    NODE_NAME = "Gemini Service Connector 🦉| OwlV"
     @classmethod
     def INPUT_TYPES(cls):
         return {

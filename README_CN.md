@@ -50,12 +50,33 @@
 
 ## 安装方法
 
-1. 将整个文件夹复制到 ComfyUI 的 `custom_nodes` 目录下
+### 方式一：手动安装
+
+1. 将整个文件夹复制到 ComfyUI 的 `custom_nodes` 目录下。
 2. 安装依赖包：
    ```bash
    pip install -r requirements.txt
    ```
-3. 重启 ComfyUI
+3. 重启 ComfyUI。
+
+### 方式二：Git Clone
+
+1. 进入 ComfyUI 的 `custom_nodes` 目录。
+2. 克隆仓库：
+   ```bash
+   git clone https://github.com/OwlvChirotha/ComfyUI-Translator.git
+   ```
+3. 安装依赖包：
+   ```bash
+   pip install -r ComfyUI-Translator/requirements.txt
+   ```
+4. 重启 ComfyUI。
+
+### 方式三：ComfyUI Manager 安装
+
+1. 打开 ComfyUI Manager，搜索 `ComfyUI-Translator`。
+2. 通过 Manager 界面安装插件。
+3. 重启 ComfyUI 以加载新节点。
 
 ## 使用方法
 
@@ -183,5 +204,9 @@
 
 ## 许可证
 
-本项目遵循 MIT 许可证。
+本项目遵循 GNU 通用公共许可证第 3 版（GPL-3.0）。
+
+- 您可以在 GPL-3.0 条款下使用、修改与重新发布本项目。
+- 任何衍生作品也必须以 GPL-3.0 发布。
+- 完整许可证文本请参见项目根目录的 `LICENSE` 文件或 <https://www.gnu.org/licenses/gpl-3.0.html>。
 

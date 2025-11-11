@@ -3,6 +3,7 @@ from typing import Tuple
 
 
 class LLMTranslatorNode:
+    NODE_NAME = "LLM Translator 🦉| OwlV"
     @classmethod
     def INPUT_TYPES(cls):
         return {

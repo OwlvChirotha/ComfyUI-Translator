@@ -6,6 +6,7 @@ from .llm_client import LLMClient
 
 
 class LLMLocalModelLoaderNode:
+    NODE_NAME = "Load LLM Model 🦉| OwlV"
     @classmethod
     def INPUT_TYPES(cls):
         return {

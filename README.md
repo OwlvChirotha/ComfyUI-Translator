@@ -49,12 +49,33 @@ High-quality translation powered by Large Language Models, works with:
 
 ## Installation
 
-1. Copy the entire folder to ComfyUI's `custom_nodes` directory
+### Method 1: Manual Installation
+
+1. Copy the entire folder to ComfyUI's `custom_nodes` directory.
 2. Install dependencies:
    ```bash
    pip install -r requirements.txt
    ```
-3. Restart ComfyUI
+3. Restart ComfyUI.
+
+### Method 2: Git Clone
+
+1. Navigate to ComfyUI's `custom_nodes` directory.
+2. Clone the repository:
+   ```bash
+   git clone https://github.com/OwlvChirotha/ComfyUI-Translator.git
+   ```
+3. Install dependencies:
+   ```bash
+   pip install -r ComfyUI-Translator/requirements.txt
+   ```
+4. Restart ComfyUI.
+
+### Method 3: ComfyUI Manager
+
+1. Open ComfyUI Manager and search for `ComfyUI-Translator`.
+2. Install the plugin through the Manager interface.
+3. Restart ComfyUI to load the newly installed nodes.
 
 ## Usage
 
@@ -182,7 +203,11 @@ Benefits of Dedicated Connectors:
 
 ## License
 
-This project is licensed under the MIT License.
+This project is licensed under the GNU General Public License v3.0 (GPL-3.0).
+
+- You may use, modify, and redistribute this project under the terms of the GPL-3.0.
+- Any derivative works must also be distributed under the GPL-3.0.
+- A full copy of the license is provided in the `LICENSE` file or at <https://www.gnu.org/licenses/gpl-3.0.en.html>.
 
 
 

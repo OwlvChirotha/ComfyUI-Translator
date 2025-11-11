@@ -6,6 +6,7 @@ from .llm_connectors import DeepSeekConnector
 
 
 class DeepSeekServiceConnectorNode:
+    NODE_NAME = "DeepSeek Service Connector 🦉| OwlV"
     @classmethod
     def INPUT_TYPES(cls):
         return {

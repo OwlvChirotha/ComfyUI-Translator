@@ -6,6 +6,7 @@ from .llm_connectors import SiliconFlowConnector
 
 
 class SiliconFlowServiceConnectorNode:
+    NODE_NAME = "SiliconFlow Service Connector 🦉| OwlV"
     @classmethod
     def INPUT_TYPES(cls):
         return {
