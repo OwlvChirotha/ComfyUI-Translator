@@ -1,3 +1,5 @@
+__version__ = "1.0.0"
+
 from .basic_translator_node import TranslatorNode
 from .llm_translator_node import LLMTranslatorNode
 from .llm_model_loader_node import LLMLocalModelLoaderNode
